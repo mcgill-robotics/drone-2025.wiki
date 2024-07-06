@@ -4,6 +4,7 @@ Welcome to the drone wiki! Here you will be able to find tutorials, information 
 ##  Section description 
 The following sections can be found in their associated pages on the right.
 1. System overview and software structure
+   + System goal : SUAS Competition
    + Introduction to autonomous UAVs 
    + 2024's software structure
    + This year's structure to come
@@ -16,7 +17,7 @@ The following sections can be found in their associated pages on the right.
    + Robotic Framework (ROS 2)
    + Terminal Multiplexer (Tmux)
    + Simulation (PX4 and Gazebo)
-3. Links of interest
+4. Links of interest
    + Computer Vision
    + Path Planning
    + Mapping
