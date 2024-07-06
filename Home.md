@@ -7,7 +7,7 @@ The following sections can be found in their associated pages on the right.
    + System goal : SUAS Competition
    + Introduction to autonomous UAVs 
    + 2024's software structure
-   + This year's structure to come
+   + This year's software structure
 2. Setting up your environment
    + Getting Ubuntu 22.04 LTS
    + Getting Git, ROS 2, Gazebo simulator, PX4 firmware, Tmux
@@ -21,4 +21,5 @@ The following sections can be found in their associated pages on the right.
    + Computer Vision
    + Path Planning
    + Mapping
-   + Libraries documentation
+   + 3rd party libraries
+   + Misc.
