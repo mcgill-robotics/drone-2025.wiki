@@ -1,4 +1,4 @@
-# Drone 2025
+## Drone 2025
 Welcome to the drone wiki! Here you will be able to find tutorials, information and links that may be of interest if you will be working on the drone project.
 
 ##  Section description 
