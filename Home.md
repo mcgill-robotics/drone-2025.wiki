@@ -10,7 +10,7 @@ The following sections can be found in their associated pages on the right.
    + This year's software structure
 2. Setting up your environment
    + Getting Ubuntu 22.04 LTS
-   + Getting Git, ROS 2, Gazebo simulator, PX4 firmware, Tmux
+   + Getting Git, ROS 2, Gazebo simulator, PX4 firmware, QGroundControl, Tmux
    + Optional tools
 3. Tutorials
    + Version Control (Git)
