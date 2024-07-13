@@ -6,7 +6,7 @@ The following sections can be found in their associated pages on the right.
 1. System overview and software structure
    + System goal : SUAS Competition
    + Introduction to autonomous UAVs 
-   + 2024's software structure
+   + Drone 2024's software structure
    + This year's software structure
 2. Setting up your environment
    + Getting Ubuntu 22.04 LTS
