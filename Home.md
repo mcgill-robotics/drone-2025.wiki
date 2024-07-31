@@ -10,7 +10,7 @@ The following sections can be found in their associated pages on the right.
    + This year's software structure
 2. Setting up your environment
    + Virtual Machines for tool set and Gazebo server + Gazebo-classic client running natively
-   + Optional tools
+   + Optional customization
    + Considered approaches (For future lead's reference)
 3. Tutorials
    + Version Control (Git)
