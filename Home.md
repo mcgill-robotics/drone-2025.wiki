@@ -1,10 +1,10 @@
 ## Drone 2025
-Welcome to the drone wiki! Here you will be able to find tutorials, information and links that may be of interest if you will be working on the drone project.
+Welcome to the drone wiki! Here you will be able to find tutorials, information, and links that may be of interest if you will be working on the drone project.
 
 ##  Section description 
-The following sections can be found in their associated pages on the right.
+The following sections can be found on their associated pages on the right.
 1. System overview and software structure
-   + System goal : SUAS Competition
+   + System goal: SUAS Competition
    + Introduction to autonomous UAVs 
    + Drone 2024's software structure
    + This year's software structure
